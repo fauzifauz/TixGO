@@ -1,0 +1,14 @@
+# Java build artifacts
+**/target/
+**/*.class
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+
+# System files
+.DS_Store
+
+# Logs
+*.log

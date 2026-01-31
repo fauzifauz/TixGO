@@ -1,0 +1,144 @@
+/* Admin Dashboard Responsive Styles */
+
+/* Mobile Hamburger Button */
+.admin-mobile-menu-btn {
+    display: none;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 12px rgba(0, 82, 155, 0.3);
+    cursor: pointer;
+}
+
+@media (max-width: 1023px) {
+    .admin-mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Hide sidebar by default on mobile/tablet */
+    .admin-sidebar {
+        position: fixed !important;
+        left: -300px !important;
+        transition: left 0.3s ease !important;
+        z-index: 1000 !important;
+        box-shadow: 2px 0 20px rgba(0, 0, 0, 0.2) !important;
+    }
+
+    .admin-sidebar.open {
+        left: 0 !important;
+    }
+
+    /* Adjust main content */
+    .admin-main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+}
+
+/* Responsive Tables */
+@media (max-width: 1023px) {
+    .admin-table-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .admin-table-container table {
+        min-width: 800px;
+    }
+}
+
+/* Responsive Stat Cards */
+@media (max-width: 767px) {
+    .admin-stats-grid {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .admin-stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+/* Responsive Modals */
+@media (max-width: 767px) {
+    .admin-modal {
+        width: 95% !important;
+        max-width: none !important;
+        padding: 20px !important;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .admin-modal h3 {
+        font-size: 1.25rem !important;
+    }
+}
+
+/* Responsive Charts */
+@media (max-width: 767px) {
+    .admin-chart {
+        height: 200px !important;
+    }
+}
+
+/* Mobile Menu Overlay */
+.admin-mobile-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+@media (max-width: 1023px) {
+    .admin-mobile-overlay.active {
+        display: block;
+    }
+}
+
+/* Responsive Sidebar Items */
+@media (max-width: 1023px) {
+    .admin-sidebar {
+        width: 280px !important;
+    }
+}
+
+/* Responsive Profile Section */
+@media (max-width: 767px) {
+    .admin-profile-section {
+        padding: 16px !important;
+    }
+
+    .admin-profile-section img {
+        height: 40px !important;
+    }
+}
+
+/* Responsive Buttons */
+@media (max-width: 767px) {
+    .admin-action-buttons {
+        flex-direction: column !important;
+        gap: 8px !important;
+    }
+
+    .admin-action-buttons button {
+        width: 100% !important;
+    }
+}
+
+/* Responsive Form Grid */
+@media (max-width: 767px) {
+    .admin-form-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
